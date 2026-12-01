@@ -535,7 +535,7 @@ function openPolicyModal(type) {
         <h3>Precios, disponibilidad e imágenes</h3>
         <p>No mostramos precios ni valoraciones. El precio, las tallas y la disponibilidad son los que indique Amazon.es en el momento de la compra. No mostramos fotos de producto: cada tarjeta es un diseño propio con la marca y el modelo; las imágenes oficiales están en Amazon.es.</p>
         <h3>Selección del catálogo</h3>
-        <p>Los modelos se eligieron de las listas «Los más vendidos» de Amazon.es en octubre de 2026. Los distintivos «Top ventas» y «Nº 1» se refieren a esas listas en esa fecha; la clasificación de Amazon cambia continuamente.</p>
+        <p>Los modelos se eligieron de las listas «Los más vendidos» de Amazon.es en diciembre de 2026 (edición de Navidad). Los distintivos «Top ventas» y «Nº 1» se refieren a esas listas en esa fecha; la clasificación de Amazon cambia continuamente.</p>
       `;
       break;
 

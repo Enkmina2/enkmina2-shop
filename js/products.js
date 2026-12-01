@@ -1,7 +1,7 @@
 /**
  * ENKMINA2 SHOP - Catálogo de zapatillas
  *
- * Elegido de "Los más vendidos" de Amazon.es el 31-10-2026 (revisar cada mes).
+ * Elegido de "Los más vendidos" de Amazon.es el 01-12-2026, edición de Navidad (revisar cada mes).
  * Cada producto guarda sus ASIN por versión: hombre, mujer o unisex.
  * Los enlaces a Amazon.es se generan en app.js con amazonUrl(asin).
  * No se guardan precios, valoraciones ni fotos de Amazon.
@@ -10,7 +10,7 @@
  */
 
 // Fecha de la consulta de las listas, para los badges
-const LISTAS_FECHA = "oct. 2026";
+const LISTAS_FECHA = "dic. 2026";
 
 const PRODUCTS_DATA = [
   // ---------------- RUNNING ----------------
@@ -23,7 +23,7 @@ const PRODUCTS_DATA = [
     ambientImage: "img/ambiente/galaxy-8.webp",
     ambientAlt: "Pareja corriendo por un paseo marítimo al amanecer",
     badge: `Nº 1 en running · ${LISTAS_FECHA}`,
-    description: "Zapatilla de running de adidas. Sucesora de la Galaxy 7. Fue la nº 1 en las listas de running de hombre y de mujer de Amazon.es."
+    description: "Zapatilla de running de adidas. Sucesora de la Galaxy 7. Es la nº 1 en las listas de running de hombre y de mujer de Amazon.es."
   },
   {
     id: 2,
@@ -34,7 +34,7 @@ const PRODUCTS_DATA = [
     ambientImage: "img/ambiente/runfalcon-6.webp",
     ambientAlt: "Pareja trotando en una pista de atletismo por la mañana",
     badge: `Top ventas Amazon.es · ${LISTAS_FECHA}`,
-    description: "Zapatilla de running de adidas. Sucesora de la Runfalcon 5. Estaba en el top 10 de running de hombre y de mujer de Amazon.es."
+    description: "Zapatilla de running de adidas. Sucesora de la Runfalcon 5. Está en el top 3 de running de hombre y de mujer de Amazon.es."
   },
   {
     id: 3,
@@ -45,7 +45,7 @@ const PRODUCTS_DATA = [
     ambientImage: "img/ambiente/duramo-sl-2.webp",
     ambientAlt: "Pareja corriendo por una calle de ciudad al anochecer",
     badge: `Top ventas Amazon.es · ${LISTAS_FECHA}`,
-    description: "Zapatilla de running de adidas para correr en carretera. Estaba en el top 5 de running de hombre y de mujer de Amazon.es."
+    description: "Zapatilla de running de adidas para correr en carretera. Está en el top 10 de running de hombre y de mujer de Amazon.es."
   },
   {
     id: 4,
@@ -56,7 +56,7 @@ const PRODUCTS_DATA = [
     ambientImage: "img/ambiente/gel-contend-10.webp",
     ambientAlt: "Pareja corriendo por un parque en otoño",
     badge: `Top ventas Amazon.es · ${LISTAS_FECHA}`,
-    description: "Zapatilla de running de Asics. Estaba en el top 10 de running de hombre y de mujer de Amazon.es."
+    description: "Zapatilla de running de Asics. Está en la lista de running de mujer de Amazon.es."
   },
   {
     id: 5,
@@ -67,18 +67,18 @@ const PRODUCTS_DATA = [
     ambientImage: "img/ambiente/charged-surge-4.webp",
     ambientAlt: "Pareja corriendo por un puente de la ciudad al amanecer",
     badge: `Top ventas Amazon.es · ${LISTAS_FECHA}`,
-    description: "Zapatilla de running de Under Armour para correr en carretera. Estaba en las listas de running de hombre y de mujer de Amazon.es."
+    description: "Zapatilla de running de Under Armour para correr en carretera. Es la nº 2 de running de mujer y está en el top 10 de hombre de Amazon.es."
   },
   {
     id: 6,
-    name: "Vomero 18",
-    brand: "Nike",
-    categories: ["running"],
-    asins: { mujer: "B0DTKN5JCJ" },
-    ambientImage: "img/ambiente/vomero-18.webp",
-    ambientAlt: "Mujer corriendo por un parque de la ciudad al atardecer",
-    badge: `Top ventas Amazon.es · ${LISTAS_FECHA}`,
-    description: "Zapatilla de running de Nike. Estaba en el top 10 de running de mujer de Amazon.es."
+    name: "Gel-Nimbus 28",
+    brand: "Asics",
+    categories: ["running", "novedades"],
+    asins: { hombre: "B0G44Z9CFK", mujer: "B0G2MKYSK2" },
+    ambientImage: "img/ambiente/gel-nimbus-28.webp",
+    ambientAlt: "Hombre corriendo junto a un río en una mañana fría de invierno",
+    badge: `Idea para regalar · ${LISTAS_FECHA}`,
+    description: "Zapatilla de running de Asics con mucha amortiguación. Está en el top 10 de running de mujer y en la lista de hombre de Amazon.es."
   },
 
   // ---------------- URBANO ----------------
@@ -90,8 +90,8 @@ const PRODUCTS_DATA = [
     asins: { hombre: "B082N4NRCN", mujer: "B07H61JFTV" },
     ambientImage: "img/ambiente/uno-stand-on-air.webp",
     ambientAlt: "Pareja paseando por una plaza soleada",
-    badge: `Top ventas Amazon.es · ${LISTAS_FECHA}`,
-    description: "Zapatilla urbana de Skechers. Estaba en el top 10 de zapatillas de hombre y de mujer de Amazon.es."
+    badge: `Nº 1 en zapatillas hombre · ${LISTAS_FECHA}`,
+    description: "Zapatilla urbana de Skechers. Es la nº 1 de zapatillas de hombre y está en el top 5 de mujer de Amazon.es."
   },
   {
     id: 8,
@@ -102,7 +102,7 @@ const PRODUCTS_DATA = [
     ambientImage: "img/ambiente/vl-court-3.webp",
     ambientAlt: "Pareja paseando por una calle de casco antiguo con cafés",
     badge: `Top ventas Amazon.es · ${LISTAS_FECHA}`,
-    description: "Zapatilla de calle de adidas con estilo de pista clásico. Estaba en las listas de zapatillas de hombre y de mujer de Amazon.es."
+    description: "Zapatilla de calle de adidas con estilo de pista clásico. Está en el top 10 de zapatillas de hombre y de mujer de Amazon.es."
   },
   {
     id: 9,
@@ -113,7 +113,7 @@ const PRODUCTS_DATA = [
     ambientImage: "img/ambiente/smash-3-l.webp",
     ambientAlt: "Joven sentado en unas escaleras de la ciudad",
     badge: `Top ventas Amazon.es · ${LISTAS_FECHA}`,
-    description: "Zapatilla urbana de Puma, de estilo clásico. Estaba en la lista de zapatillas de hombre de Amazon.es."
+    description: "Zapatilla urbana de Puma, de estilo clásico. Está en la lista de zapatillas de hombre de Amazon.es."
   },
   {
     id: 10,
@@ -124,7 +124,7 @@ const PRODUCTS_DATA = [
     ambientImage: "img/ambiente/club-ii-era.webp",
     ambientAlt: "Tres amigos riendo en un skatepark",
     badge: `Top ventas Amazon.es · ${LISTAS_FECHA}`,
-    description: "Zapatilla urbana de Puma de inspiración retro. Estaba en el top 5 de zapatillas de hombre de Amazon.es."
+    description: "Zapatilla urbana de Puma de inspiración retro. Está en la lista de zapatillas de hombre de Amazon.es."
   },
   {
     id: 11,
@@ -135,7 +135,7 @@ const PRODUCTS_DATA = [
     ambientImage: "img/ambiente/graceful.webp",
     ambientAlt: "Mujer paseando por un parque verde de la ciudad",
     badge: `Nº 1 en zapatillas mujer · ${LISTAS_FECHA}`,
-    description: "Zapatilla de Skechers. Fue la nº 1 de la lista de zapatillas de mujer de Amazon.es."
+    description: "Zapatilla de Skechers. Es la nº 1 de la lista de zapatillas de mujer de Amazon.es."
   },
   {
     id: 12,
@@ -146,7 +146,7 @@ const PRODUCTS_DATA = [
     ambientImage: "img/ambiente/breaknet-sleek.webp",
     ambientAlt: "Mujer cruzando un paso de peatones",
     badge: `Top ventas Amazon.es · ${LISTAS_FECHA}`,
-    description: "Zapatilla urbana de adidas. Estaba en el top 10 de zapatillas de mujer de Amazon.es."
+    description: "Zapatilla urbana de adidas. Es la nº 2 de zapatillas de mujer de Amazon.es."
   },
 
   // ---------------- BALONCESTO ----------------
@@ -159,18 +159,18 @@ const PRODUCTS_DATA = [
     ambientImage: "img/ambiente/own-the-game-3.webp",
     ambientAlt: "Hombre botando un balón en una pista exterior al atardecer",
     badge: `Nº 1 en baloncesto · ${LISTAS_FECHA}`,
-    description: "Zapatilla de baloncesto de adidas. Fue la nº 1 de la lista de baloncesto de hombre de Amazon.es."
+    description: "Zapatilla de baloncesto de adidas. Es la nº 1 de la lista de baloncesto de hombre de Amazon.es."
   },
   {
     id: 14,
     name: "Court Vision Low Next Nature",
     brand: "Nike",
     categories: ["baloncesto", "urbano"],
-    asins: { hombre: "B0983LCM84" },
+    asins: { hombre: "B0983LCM84", mujer: "B0D6YT83HP" },
     ambientImage: "img/ambiente/court-vision-low.webp",
     ambientAlt: "Hombre junto a una pista de baloncesto con el balón bajo el brazo",
     badge: `Top ventas Amazon.es · ${LISTAS_FECHA}`,
-    description: "Zapatilla de Nike de inspiración baloncesto, muy usada como zapatilla urbana. Fue la nº 2 de la lista de baloncesto de hombre de Amazon.es."
+    description: "Zapatilla de Nike de inspiración baloncesto, muy usada como zapatilla urbana. Es la nº 2 de baloncesto de hombre y está en el top 10 de mujer de Amazon.es."
   },
   {
     id: 15,
@@ -181,18 +181,18 @@ const PRODUCTS_DATA = [
     ambientImage: "img/ambiente/court-pro-3.webp",
     ambientAlt: "Mujer botando el balón en una pista cubierta de madera",
     badge: `Top ventas Amazon.es · ${LISTAS_FECHA}`,
-    description: "Zapatilla de baloncesto de Puma. Estaba en el top 10 de la lista de baloncesto de hombre de Amazon.es."
+    description: "Zapatilla de baloncesto de Puma. Está en el top 10 de la lista de baloncesto de hombre de Amazon.es."
   },
   {
     id: 16,
-    name: "Tatum 3",
-    brand: "Jordan",
-    categories: ["baloncesto"],
-    asins: { hombre: "B0DP2S2JJD" },
-    ambientImage: "img/ambiente/tatum-3.webp",
-    ambientAlt: "Hombre lanzando a canasta en un pabellón",
-    badge: `Top ventas Amazon.es · ${LISTAS_FECHA}`,
-    description: "Zapatilla de baloncesto de la línea Jordan de Nike. Estaba en la lista de baloncesto de hombre de Amazon.es."
+    name: "Go Walk Flex – Grand Entry Slip-In",
+    brand: "Skechers",
+    categories: ["urbano", "novedades"],
+    asins: { mujer: "B0C76PMMRK" },
+    ambientImage: "img/ambiente/go-walk-flex.webp",
+    ambientAlt: "Mujer paseando por una calle con luces de Navidad",
+    badge: `Idea para regalar · ${LISTAS_FECHA}`,
+    description: "Zapatilla de Skechers para caminar, que se pone sin manos ni cordones. Está en el top 10 de zapatillas de mujer de Amazon.es."
   }
 ];
 
@@ -200,7 +200,7 @@ const PRODUCTS_DATA = [
 const HERO_PRODUCT_ID = 1;
 
 // Marcas disponibles
-const AVAILABLE_BRANDS = ["Todas", "adidas", "Nike", "Puma", "Asics", "Jordan", "Skechers", "Under Armour"];
+const AVAILABLE_BRANDS = ["Todas", "adidas", "Nike", "Puma", "Asics", "Skechers", "Under Armour"];
 
 // Colores de la tarjeta propia de cada marca (degradado)
 const BRAND_COLORS = {
@@ -208,7 +208,6 @@ const BRAND_COLORS = {
   "Nike": ["#ea580c", "#9a3412"],
   "Puma": ["#dc2626", "#7f1d1d"],
   "Asics": ["#1d4ed8", "#1e3a8a"],
-  "Jordan": ["#b91c1c", "#111827"],
   "Skechers": ["#0284c7", "#1e3a8a"],
   "Under Armour": ["#334155", "#020617"]
 };

@@ -1,7 +1,7 @@
 # ENKMINA2 SHOP 👟
 ### *«Camina con propósito»*
 
-Sitio web profesional especializado en zapatillas deportivas de marcas reconocidas (**adidas, Nike, Puma, Asics, Jordan, Skechers y Under Armour**), con identidad visual oficial de **ENKMINA2**.
+Sitio web profesional especializado en zapatillas deportivas de marcas reconocidas (**adidas, Nike, Puma, Asics, Skechers y Under Armour**), con identidad visual oficial de **ENKMINA2**.
 
 Diseñado con una estética moderna, limpia y comercial (estilo tienda online de referencia: fondo claro, tipografía moderna y detalles en negro), optimizado para velocidad y dispositivos móviles, y preparado para publicarse de forma 100% gratuita en **GitHub Pages**.
 
@@ -15,13 +15,13 @@ Diseñado con una estética moderna, limpia y comercial (estilo tienda online de
 - **Sección Principal (Hero)**: Título atractivo *«Encuentra tus próximas zapatillas»*, sellos de confianza y tarjeta visual destacada.
 - **Catálogo Dinámico e Interactivo**:
   - Filtro por categorías: *Todas, Novedades, Running, Baloncesto, Estilo Urbano*.
-  - Filtro por marcas: *adidas, Nike, Puma, Asics, Jordan, Skechers, Under Armour*.
+  - Filtro por marcas: *adidas, Nike, Puma, Asics, Skechers, Under Armour*.
   - Ordenación por destacados o por nombre (A-Z).
   - Buscador predictivo en vivo por nombre, marca o características.
 - **Tarjetas de Zapatillas**:
   - Fotografía en alta resolución con fallback automático anti-errores.
   - Tarjeta propia (degradado con el color de la marca y silueta genérica) en lugar de fotos; también sirve de respaldo si una foto no carga.
-  - Distintivo con fecha: «Top ventas Amazon.es · oct. 2026» o «Nº 1 en … · oct. 2026».
+  - Distintivo con fecha: «Top ventas Amazon.es · dic. 2026» o «Nº 1 en … · dic. 2026».
   - Botones «Hombre» y «Mujer» cuando el modelo tiene las dos versiones; si no, «Ver en Amazon» con «Modelo de hombre», «Modelo de mujer» o «Unisex».
   - Sin precios ni valoraciones escritos a mano (lo exigen las normas de Afiliados de Amazon).
   - Botón **«Ver en Amazon»** con el enlace de afiliado; al pulsar la foto o el nombre se abre la ficha con el botón **«Ver precio en Amazon»**.
