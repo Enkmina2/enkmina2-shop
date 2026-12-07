@@ -401,3 +401,26 @@ body { background-color: var(--navy); color: var(--white); }
 
 /* Logo optimizado (emblema en alta, 07-12-2026): algo más grande y con sombra suave */
 .brand-logo-img { width: 54px; height: 54px; filter: drop-shadow(0 2px 6px rgba(30, 120, 160, 0.25)); }
+
+/* ==========================================================================
+   Páginas de departamento (/zapatillas/, /regalos/...): body.subpage
+   ========================================================================== */
+.subpage .site-header { position: sticky; }
+.page-main { padding: 1.6rem 0 3.5rem; }
+.breadcrumb { font-size: .85rem; color: var(--text-muted, #7a6a58); margin-bottom: .8rem; }
+.breadcrumb a { color: inherit; text-decoration: underline; }
+.page-title { font-family: "Playfair Display", Georgia, serif; font-size: clamp(1.9rem, 4vw, 2.8rem); line-height: 1.15; margin: 0 0 1rem; }
+.page-sub { font-family: "Playfair Display", Georgia, serif; font-size: clamp(1.35rem, 2.6vw, 1.8rem); margin: 2.4rem 0 .6rem; }
+.page-text { max-width: 760px; line-height: 1.7; margin: 0 0 1rem; }
+.page-main .products-grid, .page-main .dept-grid, .page-main .book-row { margin-top: 1rem; }
+.page-chips { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .6rem; }
+.page-chip { display: inline-block; padding: .55rem 1.1rem; border-radius: 999px; border: 1px solid var(--navy-line, #e3d6c2); text-decoration: none; font-weight: 600; color: inherit; background: #fffaf0; }
+.page-chip:hover { border-color: #b8893b; }
+.subpage .nav-links a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+@media (min-width: 1500px) { body.subpage { padding-left: 0; padding-right: 0; } }
+@media (max-width: 1099px) {
+  .subpage .header-inner { flex-wrap: wrap; row-gap: .4rem; }
+  .subpage .header-inner > * { min-width: 0; }
+  .subpage .main-nav { display: block; flex: 1 1 100%; width: 100%; max-width: 100%; min-width: 0; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .subpage .nav-links { flex-wrap: nowrap; white-space: nowrap; gap: 1.1rem; padding-bottom: .4rem; }
+}
