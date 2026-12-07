@@ -1,0 +1,400 @@
+/* ==========================================================================
+   ENKMINA2 SHOP - TEMA CÁLIDO Y LUMINOSO (07-12-2026)
+   Se carga después de style.css y cambia la paleta: crema, blanco y dorado,
+   con texto marrón oscuro. Las tarjetas con foto conservan el texto blanco.
+   También estiliza los departamentos nuevos (Sudaderas, Accesorios, Libros).
+   ========================================================================== */
+
+:root {
+  /* Fondos (antes azul marino) */
+  --navy: #FBF6EC;          /* fondo general */
+  --navy-deep: #F4EBDA;     /* fondos alternos */
+  --navy-night: #EBDDC3;    /* pie de página */
+  --navy-soft: #FFFFFF;     /* tarjetas */
+  --navy-line: rgba(160, 118, 40, 0.22);
+
+  /* Texto (antes blanco) */
+  --white: #2B2117;
+  --text-soft: rgba(43, 33, 23, 0.78);
+  --text-faint: rgba(43, 33, 23, 0.58);
+
+  /* Dorado algo más oscuro para que se lea sobre fondo claro */
+  --gold: #B8862E;
+  --gold-light: #D9AE55;
+  --gold-dark: #8E6820;
+
+  --ink: #23190F;           /* texto sobre botones dorados */
+  --shadow-deep: 0 18px 44px rgba(120, 88, 30, 0.16);
+  --glow-gold: 0 0 0 1px rgba(217, 174, 85, 0.6), 0 8px 24px rgba(184, 134, 46, 0.25);
+}
+
+html { background-color: var(--navy-deep); font-size: 17px; }
+body { background-color: var(--navy); color: var(--white); }
+
+/* Texto oscuro sobre los botones dorados */
+::selection,
+.btn-primary,
+.btn-offer,
+.category-tab-btn.active,
+.amb-badge,
+.amb-btn,
+.modal-product-badge,
+.modal-cta-btn { color: var(--ink); }
+
+/* Cabecera clara */
+.site-header {
+  background: rgba(255, 252, 245, 0.96) !important;
+  border-bottom: 1px solid var(--navy-line);
+  box-shadow: 0 4px 18px rgba(120, 88, 30, 0.08);
+}
+.logo-name { color: #2B2117; }
+
+/* Hero cálido */
+.hero {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(217, 174, 85, 0.22), transparent 55%),
+    linear-gradient(180deg, #FFF9EE 0%, #F6ECDA 100%) !important;
+}
+
+/* Tarjetas con foto: el texto sigue blanco sobre el degradado */
+.amb-overlay,
+.hero-amb,
+.showcase-banner,
+.brand-visual {
+  --white: #FFFFFF;
+  --text-soft: rgba(255, 255, 255, 0.82);
+  --text-faint: rgba(255, 255, 255, 0.62);
+}
+.amb-overlay {
+  background: linear-gradient(to bottom, rgba(35, 25, 15, 0) 0%, rgba(35, 25, 15, 0.78) 42%, rgba(28, 20, 12, 0.95) 100%) !important;
+}
+
+/* Banners de las secciones de zapatillas: tono cálido */
+.showcase-banner {
+  background: linear-gradient(135deg, #3A2A18 0%, #6B4A22 100%) !important;
+  border: 1px solid rgba(217, 174, 85, 0.35);
+}
+
+/* Ventana de detalle y pie */
+.modal-container { background: #FFFDF8 !important; color: var(--white); }
+.site-footer { background: var(--navy-night) !important; color: var(--white); }
+
+/* Banner de cookies y aviso de afiliados legibles */
+.affiliate-disclaimer-card { background: #FFFFFF !important; border: 1px solid var(--navy-line); }
+
+/* ==========================================================================
+   DEPARTAMENTOS
+   ========================================================================== */
+
+.dept-strip { padding: 40px 0 8px; }
+.dept-strip h2,
+.dept-section h2 {
+  font-family: var(--font-title);
+  color: #2B2117;
+  text-align: center;
+  font-size: clamp(1.7rem, 3.4vw, 2.4rem);
+  margin-bottom: 8px;
+}
+.dept-intro {
+  text-align: center;
+  color: var(--text-soft);
+  max-width: 680px;
+  margin: 0 auto 28px;
+  line-height: 1.6;
+}
+
+.dept-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+}
+.dept-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 26px 18px;
+  background: #FFFFFF;
+  border: 1px solid var(--navy-line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-deep);
+  text-decoration: none;
+  color: #2B2117;
+  text-align: center;
+  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+.dept-tile:hover { transform: translateY(-4px); box-shadow: var(--glow-gold); }
+.dept-tile .dept-icon {
+  width: 64px; height: 64px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #F7E7C2, #E9C987);
+  font-size: 1.9rem;
+}
+.dept-tile strong { font-size: 1.12rem; }
+.dept-tile span { color: var(--text-faint); font-size: 0.92rem; }
+
+.dept-section { padding: 64px 0; }
+.dept-section.alt { background: var(--navy-deep); }
+
+.dept-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 18px;
+}
+.dept-card {
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border: 1px solid var(--navy-line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-deep);
+}
+.dept-card-top {
+  height: 118px;
+  display: flex;
+  align-items: flex-end;
+  padding: 14px 16px;
+  color: #FFFFFF;
+  font-family: var(--font-title);
+  font-size: 1.45rem;
+  font-weight: 700;
+  position: relative;
+}
+.dept-card-top .dept-emoji {
+  position: absolute; right: 14px; top: 12px;
+  font-size: 2.1rem; opacity: 0.9;
+}
+.dept-card-body {
+  padding: 14px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+.dept-card-body p { color: var(--text-soft); font-size: 0.95rem; line-height: 1.5; margin: 0; }
+.dept-btns { display: flex; gap: 8px; margin-top: auto; flex-wrap: wrap; }
+.dept-btn {
+  flex: 1;
+  display: inline-block;
+  text-align: center;
+  background: #ff9900;
+  color: #161616;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 9px 14px;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  white-space: nowrap;
+}
+.dept-btn:hover { background: #f08804; }
+
+.dept-note {
+  text-align: center;
+  color: var(--text-faint);
+  font-size: 0.85rem;
+  margin-top: 18px;
+}
+
+/* Libros y Biblias */
+.book-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px;
+  margin-bottom: 40px;
+}
+.book-card {
+  width: 170px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #2B2117;
+  text-align: center;
+}
+.book-card img {
+  width: 170px; height: auto;
+  border-radius: 6px;
+  box-shadow: 0 12px 26px rgba(60, 40, 10, 0.28);
+  margin-bottom: 12px;
+}
+.book-card strong { font-size: 1rem; }
+.book-card span.sub { color: var(--text-faint); font-size: 0.86rem; margin: 2px 0 10px; }
+.book-card .dept-btn { flex: none; margin-top: auto; }
+.bible-title {
+  text-align: center;
+  font-family: var(--font-title);
+  font-size: 1.5rem;
+  color: #2B2117;
+  margin: 8px 0 18px;
+}
+.bible-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+.bible-links .dept-btn { flex: none; }
+
+/* Las franjas de Novedades/Running/Baloncesto/Urbano repetían las pestañas
+   del catálogo: se ocultan para que los departamentos queden más cerca */
+.feature-showcase { display: none !important; }
+
+/* Título del hero algo más pequeño (el texto nuevo es más largo) */
+.hero-title { font-size: clamp(2.4rem, 5vw, 4.2rem) !important; }
+
+/* Filas completas: 6 sudaderas = 3 + 3, 8 accesorios = 4 + 4 */
+@media (min-width: 900px) {
+  #sudaderas .dept-grid { grid-template-columns: repeat(3, 1fr); }
+  #accesorios .dept-grid { grid-template-columns: repeat(4, 1fr); }
+}
+@media (min-width: 560px) and (max-width: 899px) {
+  #sudaderas .dept-grid,
+  #accesorios .dept-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Tarjetas de zapatillas sin foto (novedades): fondo marrón cálido con brillo
+   dorado, para que no se vean vacías */
+.amb-card .brand-visual,
+.modal-img-wrap .brand-visual {
+  background:
+    radial-gradient(70% 45% at 50% 32%, rgba(217, 174, 85, 0.35) 0%, rgba(217, 174, 85, 0) 70%),
+    linear-gradient(170deg, #4A3520 0%, #2A1D10 60%, #1C140B 100%) !important;
+}
+.brand-visual-shoe { fill: #E3C373; }
+
+/* Tarjetas de Sudaderas y Accesorios con foto (recorte de las imágenes de ambiente) */
+.dept-card-top.has-img {
+  height: 210px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+}
+.dept-card-top.has-img .dept-emoji { display: none; }
+
+/* Nieve y snowboard: 8 tarjetas = 4 + 4. La sección de Libros pasa a fondo claro
+   para alternar con Nieve */
+@media (min-width: 900px) { #nieve .dept-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 560px) and (max-width: 899px) { #nieve .dept-grid { grid-template-columns: repeat(2, 1fr); } }
+#libros.dept-section.alt { background: var(--navy); }
+/* 5 departamentos en la franja de accesos */
+@media (min-width: 1100px) { .dept-tiles { grid-template-columns: repeat(5, 1fr); } }
+
+/* ==========================================================================
+   LIBROS EN LOS LATERALES (se desplazan solos hacia arriba; se paran al pasar
+   el ratón). En pantallas estrechas, franja horizontal bajo el inicio.
+   ========================================================================== */
+.book-rail { display: none; }
+.rail-title {
+  font-family: var(--font-title);
+  color: #2B2117;
+  font-size: 1.05rem;
+  text-align: center;
+  margin: 0 0 10px;
+}
+.rail-book, .rail-bible {
+  display: flex; flex-direction: column; align-items: center; text-align: center;
+  background: #FFFFFF;
+  border: 1px solid var(--navy-line);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(120, 88, 30, 0.12);
+  padding: 12px 10px 14px;
+  margin-bottom: 14px;
+  text-decoration: none;
+  color: #2B2117;
+}
+.rail-book img { width: 120px; height: auto; border-radius: 4px; box-shadow: 0 8px 18px rgba(60, 40, 10, 0.3); margin-bottom: 8px; }
+.rail-book strong, .rail-bible strong { font-size: 0.9rem; line-height: 1.25; }
+.rail-book span { color: var(--text-faint); font-size: 0.78rem; margin: 2px 0 8px; }
+.rail-book em, .rail-bible em {
+  font-style: normal; font-weight: 700; font-size: 0.8rem;
+  background: #ff9900; color: #161616; border-radius: 6px; padding: 6px 12px; margin-top: 6px;
+}
+.rail-bible-img {
+  display: block; width: 100%; height: 96px; border-radius: 8px; margin-bottom: 8px;
+  background-image: url(../img/biblia-mesa.webp); background-size: cover;
+}
+
+@keyframes rail-up   { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+@keyframes band-left { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+@media (min-width: 1500px) {
+  body { padding-left: 230px; padding-right: 230px; }
+  .book-rail {
+    display: flex; flex-direction: column;
+    position: fixed; top: 112px; bottom: 14px; width: 200px; z-index: 40;
+    background: rgba(255, 250, 240, 0.92);
+    border: 1px solid var(--navy-line);
+    border-radius: 16px;
+    padding: 14px 12px 0;
+    box-shadow: var(--shadow-deep);
+  }
+  .book-rail-left { left: 14px; }
+  .book-rail-right { right: 14px; }
+  .rail-viewport {
+    flex: 1; overflow: hidden;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 24px, #000 calc(100% - 40px), transparent 100%);
+            mask-image: linear-gradient(to bottom, transparent 0, #000 24px, #000 calc(100% - 40px), transparent 100%);
+  }
+  .rail-track { animation: rail-up 28s linear infinite; }
+  .rail-track-slow { animation-duration: 40s; }
+  .book-rail:hover .rail-track, .book-rail:focus-within .rail-track { animation-play-state: paused; }
+  .book-band { display: none; }
+}
+
+/* Franja horizontal (menos de 1500 px) */
+.book-band { padding: 30px 0 6px; }
+.band-viewport { overflow: hidden; }
+.band-track { display: flex; gap: 14px; width: max-content; animation: band-left 45s linear infinite; padding: 4px 0; }
+.band-track:hover, .band-track:focus-within { animation-play-state: paused; }
+.band-track .rail-book, .band-track .rail-bible { width: 170px; margin-bottom: 0; justify-content: space-between; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rail-track, .band-track { animation: none; }
+  .rail-viewport { overflow-y: auto; }
+  .band-viewport { overflow-x: auto; }
+}
+/* El botón redondo de accesibilidad (abajo a la izquierda) no tapa el lateral */
+@media (min-width: 1500px) { .book-rail-left { bottom: 96px; } }
+
+/* Compra por departamento: foto a toda la tarjeta con el texto encima */
+.dept-tile.has-photo {
+  min-height: 300px;
+  justify-content: flex-end;
+  align-items: flex-start;
+  text-align: left;
+  padding: 18px 18px 20px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border: none;
+  color: #FFFFFF;
+  overflow: hidden;
+  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), background-size 0.4s var(--ease);
+}
+.dept-tile.has-photo strong { font-family: var(--font-title); font-size: 1.45rem; text-shadow: 0 2px 8px rgba(0,0,0,.5); }
+.dept-tile.has-photo span { color: rgba(255,255,255,0.88); font-size: 0.92rem; }
+.dept-tile.has-photo strong::after { content: " →"; color: var(--gold-light); }
+@media (max-width: 559px) { .dept-tile.has-photo { min-height: 220px; } }
+
+/* Escaparate variado en los laterales: la foto de cada tarjeta viene en línea */
+.rail-bible-img { background-size: cover; height: 110px; }
+.rail-bible .rail-sub { color: var(--text-faint); font-size: 0.76rem; margin-top: 2px; }
+.rail-track { animation-duration: 45s; }
+.rail-track-slow { animation-duration: 60s; }
+.band-track { animation-duration: 70s; }
+
+/* Los más vendidos de Amazon.es: etiqueta roja y borde dorado para que destaquen */
+.seller-badge {
+  display: inline-block;
+  background: #C7511F; color: #FFFFFF;
+  font-family: var(--font-body, inherit); font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.02em; text-transform: uppercase;
+  padding: 3px 8px; border-radius: 4px; margin: 0 0 6px;
+  text-shadow: none;
+}
+.dept-card-top .seller-badge { position: absolute; top: 12px; left: 14px; }
+.rail-top { border: 2px solid var(--gold-light); box-shadow: 0 0 0 3px rgba(217,174,85,0.25), 0 8px 20px rgba(120,88,30,0.18); }
+/* 9 tarjetas en Accesorios y Nieve: filas de 3 */
+@media (min-width: 900px) { #accesorios .dept-grid, #nieve .dept-grid { grid-template-columns: repeat(3, 1fr); } }
