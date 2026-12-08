@@ -424,3 +424,8 @@ body { background-color: var(--navy); color: var(--white); }
   .subpage .main-nav { display: block; flex: 1 1 100%; width: 100%; max-width: 100%; min-width: 0; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
   .subpage .nav-links { flex-wrap: nowrap; white-space: nowrap; gap: 1.1rem; padding-bottom: .4rem; }
 }
+/* Móvil: el menú de departamentos baja a dos líneas para que se vean todos (antes «Libros y Biblias» y «Regalos» quedaban ocultos a la derecha) */
+@media (max-width: 600px) {
+  .subpage .main-nav { overflow-x: visible; }
+  .subpage .nav-links { flex-wrap: wrap; white-space: nowrap; justify-content: flex-start; gap: .35rem 1.1rem; }
+}
